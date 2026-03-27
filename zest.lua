@@ -39,6 +39,7 @@ local Window = Rayfield:CreateWindow({
 local Tab = Window:CreateTab("Universal Script", "boxes") -- Title, Image
 local Tab99 = Window:CreateTab("99 nights", "moon")
 local TabWizard = Window:CreateTab("Wizard west", "wand") -- Title, Image
+local TabOther = Window:CreateTab("Others", "box")
 
 local Section = Tab:CreateSection("Admin Scripts")
 local Button = Tab:CreateButton({
@@ -114,5 +115,13 @@ local Button = TabWizard:CreateButton({
    Name = "Tora IsMe",
    Callback = function()
       loadstring(game:HttpGet("https://raw.githubusercontent.com/gumanba/Scripts/refs/heads/main/WizardWest"))()
+   end,
+})
+
+--others
+local Button = TabOther:CreateButton({
+   Name = "Sailor Piece",
+   Callback = function()
+     loadstring(game:HttpGet("https://flexihub.vercel.app/api/FlexiHUB"))()
    end,
 })
